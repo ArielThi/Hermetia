@@ -1,3 +1,4 @@
+import { SpeedInsights } from "@vercel/speed-insights/next"
 import { Toaster } from "@/components/ui/toaster"; // <-- se agrega aquí
 import { GeistMono } from "geist/font/mono"
 import { GeistSans } from "geist/font/sans"
@@ -23,6 +24,7 @@ export default function RootLayout({
       <body className={GeistSans.className}>
         {children}
         <Toaster /> {/* <-- se añade aquí para mostrar notificaciones */}
+        <SpeedInsights />
       </body>
     </html>
   )
